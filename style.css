@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inika', serif;
+    /* Tạo hiệu ứng tỏa màu xanh từ góc trái dưới như bản thiết kế */
+    background: radial-gradient(circle at bottom left, #b3d1c1 0%, #f5f5f5 55%, #ffffff 100%);
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    color: #1a1a1a;
+}
+
+.container {
+    width: 90%;
+    max-width: 1400px;
+    height: 90vh;
+}
+
+/* Navbar: Chỉnh lại để sát hai bên */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo img {
+    width: 60px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Phần Hero: Đây là chỗ cần sửa nhất */
+.hero {
+    display: flex;
+    align-items: center; /* Căn giữa nội dung theo chiều dọc */
+    justify-content: space-between;
+    height: 80%;
+    position: relative;
+}
+
+.content {
+    flex: 1;
+    z-index: 2; /* Để chữ nằm đè lên nếu giày to quá */
+    padding-left: 20px;
+}
+
+.title {
+    font-size: 80px; /* Chỉnh lại cho vừa khung */
+    line-height: 0.9;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.btn-shop {
+    background-color: #0d2d1e;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 40px;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Xử lý đôi giày: Phải xoay và chỉnh lại kích thước */
+.image-box {
+    flex: 1.5;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.shoe-img {
+    width: 100%; /* Giảm kích thước ảnh */
+    max-width: 700px;
+    transform: rotate(-15deg); /* BẮT BUỘC: Xoay để giống Figma */
+    filter: drop-shadow(30px 30px 60px rgba(0,0,0,0.15));
+    transition: 0.5s ease;
+}
+
+.shoe-img:hover {
+    transform: rotate(0deg) scale(1.05); /* Hiệu ứng khi di chuột vào */
+}
